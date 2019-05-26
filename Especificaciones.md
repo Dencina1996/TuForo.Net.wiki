@@ -17,12 +17,6 @@
 
 ***
 
-* **Template inferior (Footer): ✔**
-  * Hojas de estilo ✔
-  * Vista ✔
-
-***
-
 * **Página principal: ✔**
   * Hojas de estilo ✔
   * Vista ✔
@@ -102,15 +96,9 @@
 ***
 
 * **Control de errores: ✔**
-  * Cliente ✔
-  * Servidor ✔
+  * Vista ✔
+  * Asignación en el controlador ✔
    
-***
-
-* **Control de errores: ✔**
-  * Cliente ✔
-  * Servidor ✔
-
 ***
 
 * **Recursos: ✔**
