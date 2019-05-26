@@ -1,0 +1,1 @@
+![Diagrama base de datos de TuForo.Net](https://github.com/Dencina1996/TuForo.Net/blob/master/Diagrama_BBDD.png?raw=true)
